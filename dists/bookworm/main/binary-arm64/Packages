@@ -1,0 +1,118 @@
+Package: l540x-flatpak-gl
+Architecture: arm64
+Version: 0.4.1-6
+Priority: optional
+Section: libs
+Maintainer: L540x local integration <root@localhost>
+Depends: flatpak, python3 (>= 3.11), l540x-gpu-runtime (= 0.3.0-2), libllvm15, libicu72, libedit2, libxml2, libz3-4, libbsd0, libmd0
+Filename: pool/main/l540x-flatpak-gl_0.4.1-6_arm64.deb
+Size: 3609816
+MD5sum: 1b2a04d66d681c4c93e284f94b1079fb
+SHA1: a5e88b8959ca20aabe4aca9c60fdc4aa702662f7
+SHA256: c1ec71fe7c5a543bb47bc4285ebb08acf81de2941141f574bea2142adc3fc809
+SHA512: b0f61362b03b0577491703bfed020506824c25cb86f2fcb6881e529976c07946146e5f8d78e7eabd07785808b90311ad128480fc862d3b86ba3a6d55fa9058b4
+Description: L540x Maleoon GL.host driver for Freedesktop 25.08 and 26.08
+ GLVND, native GLES, Vulkan, Zink, llvmpipe and a hisi-dpu GBM backend.
+ Existing sandbox and device permissions are retained.
+
+Package: l540x-gpu-runtime
+Architecture: arm64
+Version: 0.3.0-2
+Priority: optional
+Section: x11
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 98406
+Depends: libc6 (>= 2.36), libvulkan1, libwayland-client0, libdrm2, libqt5core5a, libqt5gui5, libqt5quick5
+Filename: pool/main/l540x-gpu-runtime_0.3.0-2_arm64.deb
+Size: 21410184
+MD5sum: 489c873862b2f800aa3d5c506bc67507
+SHA1: 20fe220594a99cb55f489485e13de95d380a2573
+SHA256: 9d436b23b8cb262d94e529abe5f9cb05c28c83b2c6a838d003c210f49c4b3b8d
+SHA512: 0c3edff7783f3f581dd8e1a3faa48dc37acde285f0612145709f90164f450fe2b2872f4e8029a73e14716ad8e367ba5ae8d4236e7f203bfb82f49bf8b386d3f6
+Description: Device-local B250 graphics and video libraries for L540x
+ Machine-local drivers and opt-in launch paths for Huawei QingYun L540x.
+ Uses the distribution compositor and unmodified application binaries.
+
+Package: l540x-plasma-driver
+Architecture: arm64
+Version: 0.2.0-4
+Priority: optional
+Section: x11
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 220
+Depends: libc6 (>= 2.36), libdrm2 (>= 2.4.114), libwayland-server0, libffi8
+Filename: pool/main/l540x-plasma-driver_0.2.0-4_arm64.deb
+Size: 32728
+MD5sum: c0ffb55e1c4d2e228f94eebd81169f99
+SHA1: 97306aecc5358dd4bb72ea8f6fc57e90acdb5710
+SHA256: ef57debad583cd156e7998ccdcff6c4038e7c3f0db49de1108e663d57e155f05
+SHA512: 1fdcd69ca12f995f00e9240f3bec082b6f7e1ca1a4645dcea4d41797f2a901043b7a77fad283d6e765d3c44b0d56e31a8a3c05efd45da02e6f5e7223fbda0a52
+Description: L540x B250 private EGL, GBM and KMS driver integration (ABI 1)
+ Session-local integration for Debian 12 on Huawei L540x with existing B250
+ drivers. No firmware or KWin build, maintainer scripts or system GL changes.
+
+Package: l540x-plasma-session
+Architecture: arm64
+Version: 0.5.0-1
+Priority: optional
+Section: x11
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 22915
+Depends: bluedevil, breeze, breeze-icon-theme, bubblewrap, dbus-user-session, dolphin, fcitx5-frontend-qt5, firefox-esr, firefox-esr-l10n-zh-cn, fonts-noto-cjk, kcalc, kde-config-screenlocker, kde-spectacle, kded5, kimageformat-plugins, kio-extras, konsole, kscreen, ksystemstats, kwayland-integration, kwin-style-breeze, kwrite, libpam-systemd, libqt5sql5-sqlite, libxcb-cursor0, libxcb-xinerama0, plasma-desktop, plasma-integration, plasma-nm, plasma-pa, plasma-systemmonitor, plasma-workspace-wayland, polkit-kde-agent-1, powerdevil, python3, qdbus-qt5, qml-module-org-kde-qqc2desktopstyle, qtwayland5, xauth, xdg-desktop-portal-kde, xdg-utils, xwayland, kwin-wayland (>= 4:5.27.5), kwin-wayland (<< 4:5.28~), kwin-common (>= 4:5.27.5), kwin-common (<< 4:5.28~), l540x-plasma-driver (>= 0.2.0-4), l540x-plasma-driver (<< 0.3~), sddm, sddm-theme-breeze, libvulkan1, xdg-dbus-proxy, libffi8, libdrm2, libwayland-egl1, l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1)
+Filename: pool/main/l540x-plasma-session_0.5.0-1_arm64.deb
+Size: 2150008
+MD5sum: 08e510b7ee3d317573934754c294319d
+SHA1: c7813c229b2c4ae566779c4480ac043b26365cd5
+SHA256: f4022379255c7c91383363a0ba557c18ace99b4dbe5b7194aad0d1a2018c2665
+SHA512: 9d231ac4441c2ddfeed5dbc038714efa52a7b4f86f95bf24a335638b242ed87060d0a50a81c0f2966e8d522e83eb0b6edaacf976ac8bd2bb3059c9960f37032c
+Description: SDDM session and panel support for distribution KWin
+
+Package: l540x-vdec-driver
+Architecture: arm64
+Version: 0.5.0-2
+Priority: optional
+Section: x11
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 6
+Depends: l540x-vdec-media (>= 0.5.0-1), l540x-plasma-session (>= 0.5.0-1)
+Filename: pool/main/l540x-vdec-driver_0.5.0-2_arm64.deb
+Size: 1564
+MD5sum: 355143c39ecbba34846e2f7e20fd84c9
+SHA1: aa5c4f457e28a0c6941b8443a9ecd475a8d25bb9
+SHA256: ad2bce2bf0b48f83b2eda444771e415eac28767148ee437e43040dd03c298dac
+SHA512: fb0e864276c2a3af60aee89627d790541594755409e1985a5d1de529dad7b022799f0cbba62d8592d7caccdebe489ba96f13144ba5dc039fb255757d2fba50cc
+Description: L540x VDEC transition to system VA-API
+ Retires the original private launcher. Existing browser profiles are preserved.
+
+Package: l540x-vdec-media
+Architecture: arm64
+Version: 0.5.0-2
+Priority: optional
+Section: video
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 258
+Depends: l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1), bubblewrap, libc6 (>= 2.36), libstdc++6, libseccomp2, libgstreamer-plugins-bad1.0-0, libva2 (>= 2.17), libva-wayland2, libva-drm2, python3 (>= 3.11), init-system-helpers (>= 1.56), systemd (>= 252), udev
+Filename: pool/main/l540x-vdec-media_0.5.0-2_arm64.deb
+Size: 61008
+MD5sum: c68dd611708dce8edb74aa7b1e9ed2fa
+SHA1: ca559abf9579e9fb95a2b608bcaab5f35d2bda23
+SHA256: d7cb4b94247bd5e7ad6ab62d3b8e9f39e767dc4703d4e9561c65ff6efc97c102
+SHA512: 7a17fa7bc511d028f8e369d79eab7e33cccc7a8640ca1745332f4bf225254d05aaa72fb6d38a614491d046de7e87e1d6d9a562156ef4d602c6d8fc69bcef48fe
+Description: HiSilicon VDEC VA-API driver, render service and media defaults
+
+Package: l540x-zink
+Architecture: arm64
+Version: 0.5.0-3
+Priority: optional
+Section: video
+Maintainer: L540x local build <root@localhost>
+Installed-Size: 17089
+Depends: l540x-gpu-runtime (= 0.3.0-2), libc6 (>= 2.36), libgcc-s1, libstdc++6, libzstd1, libvulkan1, libgl1, libegl1, libgles2, libgbm1 (>= 25.0.7), libglvnd0, libwayland-client0, libwayland-server0, libwayland-egl1, libdrm2, libx11-6, libx11-xcb1, libxext6, libxxf86vm1, libxshmfence1, libxcb1, libxcb-dri3-0, libxcb-glx0, libxcb-present0, libxcb-randr0, libxcb-xfixes0, libxcb-shm0, libxcb-sync1, libgl1-mesa-dri, libegl-mesa0, libglx-mesa0, libllvm15
+Filename: pool/main/l540x-zink_0.5.0-3_arm64.deb
+Size: 3285048
+MD5sum: ae5e57215d4c0ef395e7343759235ac1
+SHA1: 7e4dae639cf98f624ce92a52b1cb5cfed044ed9d
+SHA256: f855c4418f5e2c96a729a0c27e775e2bfc20b8142107e6a86c9602848d668a7e
+SHA512: f1b46dfd4b36c531c7b46b439da2ef4d6c34190734c0636f70258ec2a8996015ebe2d1afc4dc3de4d7e5dab4838585babaed38f21944cfb70f35f65eeaaa6389
+Description: Maleoon 910 GLVND and Vulkan with VA-API PRIME interop
+

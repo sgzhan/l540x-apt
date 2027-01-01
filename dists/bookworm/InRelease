@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: L540x-APT
+Label: L540x-APT
+Suite: bookworm
+Codename: bookworm
+Date: Fri, 01 Jan 2027 01:41:49 +0000
+Architectures: arm64
+Components: main
+Description: HUAWEI QingYun L540x-A101 (Kirin 9000C / Maleoon 910) Debian 12 ARM64 GPU & Media APT Repository
+MD5Sum:
+ 2cf4871b2293376b32fa10289f83a0c8             6781 main/binary-arm64/Packages
+ 43c2559afb56085a62d1e207db7a3604             3022 main/binary-arm64/Packages.gz
+ da8b9fa2eb6e01186a6e3f2ffba112b7             2964 main/binary-arm64/Packages.xz
+SHA1:
+ d875457c07f32f459b084fb36051343462c257ae             6781 main/binary-arm64/Packages
+ e4702916377ab3c85da4bdb2b73ffd9320093402             3022 main/binary-arm64/Packages.gz
+ 0a8944708b15dd98be0625b27cd7c8573bc4fbb6             2964 main/binary-arm64/Packages.xz
+SHA256:
+ 1fcd5888b7206d3fbec5e46b967cd3bcf2b46df8f1488aa9cf3eb0c271e9cb79             6781 main/binary-arm64/Packages
+ b2680d377fbfa84c040f0833821638f887c4aa570f11dc0c74f39c16c01a84c4             3022 main/binary-arm64/Packages.gz
+ 98654a97319045e0144f273149ab97caa23252f8bb5e615b452ff4e755b48bbf             2964 main/binary-arm64/Packages.xz
+SHA512:
+ c06988781d7259f231a996423e75f6db915fa5821de436ad2aca73f040d82a6880a3ec623be505973b5c4fed047eea8696fe7d409a5cb521c643590e0e78a2ce             6781 main/binary-arm64/Packages
+ 757f40c770e121390491bf66e30ab5b514ad8f50625ad6b52b73bf7608866027d0a1707e047fc4c66a784ab9394ac5abd7985b1d4e6025ab438bb55a229459c0             3022 main/binary-arm64/Packages.gz
+ 98d5b272103a65eb1db4ee6ed6a45452d90aadfd1227a57c9ee8da97a05be4d5e1b6fffc0b1c6194ab8baef84605a039fc93bd70455f3c6f3dc825c64e70fd2c             2964 main/binary-arm64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iIQEARYIACwWIQSsgA7zD/RDGoE4fiLTAXuPmyHVZgUCazcEXQ4cYXB0QGhlbWFw
+LnRvcAAKCRDTAXuPmyHVZuREAP9kfsMQ/9BHmL3tox82lctuC7Ews8rRrfUoslZQ
+cWl0oAD/QATZfAt79+ogTOI//nWmKlzl+c8ZlbOyOefHWInhLgg=
+=8nwJ
+-----END PGP SIGNATURE-----
