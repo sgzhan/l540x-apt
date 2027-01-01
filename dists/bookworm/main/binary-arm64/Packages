@@ -1,3 +1,58 @@
+Package: l540x-debian12-fixes
+Architecture: arm64
+Version: 1.0.0-1
+Priority: optional
+Section: libs
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: xdg-dbus-proxy, ksystemstats (>= 5.27~), ksystemstats (<< 5.28~)
+Breaks: ksystemstats (>= 5.28~)
+Filename: pool/main/l540x-debian12-fixes_1.0.0-1_arm64.deb
+Size: 62960
+MD5sum: a3fadeb3e77e5af61282c0f20d51c7a1
+SHA1: 315a926c303852e91b956931c74f7f226a36c961
+SHA256: 0462ffdfd0aa4f9886459b046b7299da0c8fa9893edfaa97ecab0a58f40fa810
+SHA512: 562b9e5799cc581ff63df5848b15e629d425f22485878ce79ae344232b09e8239e0b09c959a28df1d39e12a18a2f9cb14a53f1a725f50c1ab61806fb5ef1a753
+Description: Debian 12 compatibility patches for HUAWEI L540x (Kirin 9000C)
+ Ships xdg-dbus-proxy 0.1.6 (for Flatpak portal compatibility) and a patched
+ ksystemstats_plugin_cpu.so fixing the /proc/cpuinfo EOF infinite loop on
+ Kirin 9000C kernels. Uses dpkg-divert to cleanly preserve and restore
+ upstream Debian binaries.
+
+Package: l540x-desktop-assets
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: misc
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: fontconfig
+Filename: pool/main/l540x-desktop-assets_1.0.0-1_all.deb
+Size: 61861408
+MD5sum: 7648bd4d212bd98a1ed35ee1bc12ce80
+SHA1: 49ec6b0335a410b047d6e88fc3003d980902299e
+SHA256: c874df396f28fe3d2c4025340afa4aaf3cc8e45e6b638bb35fd274349b8c13fb
+SHA512: cb673dbfaded60da50c80c772e8ec804599d2778cb8b021fffc6398bb268fd15f2537c546d970eba12115975ba1c34364d6cb4e508774b9a8861a9a68736ee3d
+Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
+ Ships Tela-circle (light/dark) icon themes, Vimix cursor themes, Hack Nerd
+ Font Mono, Source Han Sans/Serif SC, and Big Sur day/night SDDM wallpapers.
+
+Package: l540x-desktop-polish
+Architecture: arm64
+Version: 1.0.0-1
+Priority: optional
+Section: x11
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: systemd, python3, sddm, fcitx5
+Filename: pool/main/l540x-desktop-polish_1.0.0-1_arm64.deb
+Size: 5519180
+MD5sum: 2a8476ae645de3965970de497b83af9f
+SHA1: 81466a1bceaddc5f69d86593e01586dfe33d39af
+SHA256: b1b94bf6a9a64d963996eec8e6f8fb3a27d03e7c825ed11532ffa49289a0799c
+SHA512: 780ab51bfda867c8efa50f78fa6a434ba79feb050f67b51e88b63c53eaea8dfa2774ebac8279be26742ab4ed9a8554febe6e46969d4f58fe1016640b45a36243
+Description: Desktop ergonomics and theme automation for HUAWEI L540x
+ Bundles keyd, linux-3-finger-drag, darkman, timewall, day/night Plasma+GTK
+ theme switcher (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend
+ helper, X11 libinput/display configs, and fontconfig/fcitx5 integration.
+
 Package: l540x-flatpak-gl
 Architecture: arm64
 Version: 0.4.1-6
@@ -32,6 +87,24 @@ SHA512: 0c3edff7783f3f581dd8e1a3faa48dc37acde285f0612145709f90164f450fe2b2872f4e
 Description: Device-local B250 graphics and video libraries for L540x
  Machine-local drivers and opt-in launch paths for Huawei QingYun L540x.
  Uses the distribution compositor and unmodified application binaries.
+
+Package: l540x-hardware-base
+Architecture: arm64
+Version: 1.0.0-1
+Priority: optional
+Section: admin
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: alsa-utils, brightnessctl, triggerhappy, rfkill, systemd
+Filename: pool/main/l540x-hardware-base_1.0.0-1_arm64.deb
+Size: 54216
+MD5sum: c8dffee4ee72de482b7fb35e17d3df0e
+SHA1: 97610f73d3186290d580212c9247d4037a6bf00b
+SHA256: e39e1aac4c6ddf27061645ece70e49ca7c106cd2f64e9e8581470389b93e07dd
+SHA512: 44dd60a0172f6da7d792dbb31ccff047e829dac944872d8491ae0296d9fd27f8f970939dac336d45d5fa7e360f2daf499a148fa3d09c45168cfc2128095ff6d5
+Description: HUAWEI QingYun L540x-A101 hardware base configuration and services
+ Provides Hi1105 Wi-Fi/BT platform init, NetworkManager Hi1105 preload fix,
+ CX11880 audio init and resume hooks, brightness hotkeys, udev/tmpfiles/polkit
+ rules, logind power policy, and Debian kernel upgrade protection.
 
 Package: l540x-plasma-driver
 Architecture: arm64
@@ -99,6 +172,24 @@ SHA1: ca559abf9579e9fb95a2b608bcaab5f35d2bda23
 SHA256: d7cb4b94247bd5e7ad6ab62d3b8e9f39e767dc4703d4e9561c65ff6efc97c102
 SHA512: 7a17fa7bc511d028f8e369d79eab7e33cccc7a8640ca1745332f4bf225254d05aaa72fb6d38a614491d046de7e87e1d6d9a562156ef4d602c6d8fc69bcef48fe
 Description: HiSilicon VDEC VA-API driver, render service and media defaults
+
+Package: l540x-wireguard-gui
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: net
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, wireguard-tools, wireguard-go, sudo
+Filename: pool/main/l540x-wireguard-gui_1.0.0-1_all.deb
+Size: 8012
+MD5sum: 05a3666c6d99ba45bea986a7cb502947
+SHA1: 21b2976c3c05a6d10b85dda2da14e73f1e0e22c8
+SHA256: 8b1b0e07084ecd0f89e9365687e89b1975ebf589dde74d66c2ec7b4b9cc87e69
+SHA512: eff66108fdc46225afe144077fc47000352949721e205fde8be1304020a3d93732b0e46fdac520d9ff7472be5677f092819ee4ee8c819f985be464c9e04891d6
+Description: Lightweight WireGuard GUI and KDE StatusNotifier tray for L540x
+ Provides a GTK3 WireGuard tunnel manager with native KDE StatusNotifierItem
+ system tray integration and a privileged wg-ctl helper for userspace
+ wireguard-go kernels.
 
 Package: l540x-zink
 Architecture: arm64
