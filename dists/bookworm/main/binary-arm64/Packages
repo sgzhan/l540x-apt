@@ -90,20 +90,22 @@ Description: Device-local B250 graphics and video libraries for L540x
 
 Package: l540x-hardware-base
 Architecture: arm64
-Version: 1.0.0-1
+Version: 1.0.0-2
 Priority: optional
 Section: admin
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: alsa-utils, brightnessctl, triggerhappy, rfkill, systemd
-Filename: pool/main/l540x-hardware-base_1.0.0-1_arm64.deb
-Size: 54216
-MD5sum: c8dffee4ee72de482b7fb35e17d3df0e
-SHA1: 97610f73d3186290d580212c9247d4037a6bf00b
-SHA256: e39e1aac4c6ddf27061645ece70e49ca7c106cd2f64e9e8581470389b93e07dd
-SHA512: 44dd60a0172f6da7d792dbb31ccff047e829dac944872d8491ae0296d9fd27f8f970939dac336d45d5fa7e360f2daf499a148fa3d09c45168cfc2128095ff6d5
+Recommends: iw
+Filename: pool/main/l540x-hardware-base_1.0.0-2_arm64.deb
+Size: 54964
+MD5sum: 231f1321740a669fadc6bcfdfd011e45
+SHA1: 06f802380ce8ef0e0019435b6db0e41cc683dd68
+SHA256: 0305788f8571ff95b56199f77960687c5df1a6e4127fc91349bc690dc411b9d1
+SHA512: c8d69989bbc5d14aadeea6bba177092c768604bf38eaef49c0eb4b4d831fd894506a75e1fbc6b1e2609f35b2c945b59136e137881cfdb679f6cac0af3e2dc484
 Description: HUAWEI QingYun L540x-A101 hardware base configuration and services
  Provides Hi1105 Wi-Fi/BT platform init, NetworkManager Hi1105 preload fix,
- CX11880 audio init and resume hooks, brightness hotkeys, udev/tmpfiles/polkit
+ Wi-Fi low-latency and MAC/powersave configs, CX11880 audio/PulseAudio and
+ resume hooks, journald size limit, brightness hotkeys, udev/tmpfiles/polkit
  rules, logind power policy, and Debian kernel upgrade protection.
 
 Package: l540x-plasma-driver
