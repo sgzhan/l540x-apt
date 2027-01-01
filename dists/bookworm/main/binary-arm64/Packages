@@ -161,18 +161,18 @@ Description: L540x VDEC transition to system VA-API
 
 Package: l540x-vdec-media
 Architecture: arm64
-Version: 0.6.0-1
+Version: 0.6.0-2
 Priority: optional
 Section: video
 Maintainer: L540x local build <root@localhost>
-Installed-Size: 384
+Installed-Size: 348
 Depends: l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1), bubblewrap, libc6 (>= 2.36), libstdc++6, libseccomp2, libgstreamer-plugins-bad1.0-0, libva2 (>= 2.17), libva-wayland2, libva-drm2, python3 (>= 3.11), init-system-helpers (>= 1.56), systemd (>= 252), udev
-Filename: pool/main/l540x-vdec-media_0.6.0-1_arm64.deb
-Size: 58888
-MD5sum: e4ec6305aebfb3488d4c067930ce0a35
-SHA1: fc90f6becadb6368baa085567c43a16d8018490c
-SHA256: e3fa4f172ee4d42bae7f32865dbdb38e4efb094172e9e216ddae9dfc728ff7a6
-SHA512: c77cad309fe2cc5ab2368633ca749fc704896b84e2b7fcb16858f27eb0a4f8ffd1d3a13a411375fed5be1fd1d0d3c7140dc93b264c9d71faf52d65417eea39f8
+Filename: pool/main/l540x-vdec-media_0.6.0-2_arm64.deb
+Size: 63608
+MD5sum: 5e19c68336943ac50cdf8fc8c24bd80f
+SHA1: 2b2c6dbdaba3301dc5774010aa0a320a7af18895
+SHA256: 1a12a1c408e7496e7be22f71b302d725e7c1c4a499a5c117320237c531a7f143
+SHA512: e4ff6fc02d57fb29be3b4e5e99cdce766a44d6bde6260be0497f5b310e9567e5b3b58da8f74ccfa34def4038678651570c866588dcc518194bc8129181af2004
 Description: HiSilicon VDEC VA-API driver, render service and media defaults
 
 Package: l540x-wireguard-gui
