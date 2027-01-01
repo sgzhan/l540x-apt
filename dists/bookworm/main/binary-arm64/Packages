@@ -55,17 +55,17 @@ Description: Desktop ergonomics and theme automation for HUAWEI L540x
 
 Package: l540x-flatpak-gl
 Architecture: arm64
-Version: 0.4.1-6
+Version: 0.4.1-7
 Priority: optional
 Section: libs
 Maintainer: L540x local integration <root@localhost>
 Depends: flatpak, python3 (>= 3.11), l540x-gpu-runtime (= 0.3.0-2), libllvm15, libicu72, libedit2, libxml2, libz3-4, libbsd0, libmd0
-Filename: pool/main/l540x-flatpak-gl_0.4.1-6_arm64.deb
-Size: 3609816
-MD5sum: 1b2a04d66d681c4c93e284f94b1079fb
-SHA1: a5e88b8959ca20aabe4aca9c60fdc4aa702662f7
-SHA256: c1ec71fe7c5a543bb47bc4285ebb08acf81de2941141f574bea2142adc3fc809
-SHA512: b0f61362b03b0577491703bfed020506824c25cb86f2fcb6881e529976c07946146e5f8d78e7eabd07785808b90311ad128480fc862d3b86ba3a6d55fa9058b4
+Filename: pool/main/l540x-flatpak-gl_0.4.1-7_arm64.deb
+Size: 3493204
+MD5sum: 8d1a8fc27c6aa1523cb91c28954524ba
+SHA1: aa1270c5e796a9ace254589ffa05fc75700c5cc4
+SHA256: 47daa23b2658d53dcb92ac5a39953f5ed757f36ea902a1073512c07f8c0d2ace
+SHA512: f404df7eeed2e38895cc42642d00c6e4154d808290528eef7c607b8b923bd5f765c6b1c243345257bbe9affb5e742980cfa05f581ad6c71b31f244ee965d94f2
 Description: L540x Maleoon GL.host driver for Freedesktop 25.08 and 26.08
  GLVND, native GLES, Vulkan, Zink, llvmpipe and a hisi-dpu GBM backend.
  Existing sandbox and device permissions are retained.
@@ -161,18 +161,18 @@ Description: L540x VDEC transition to system VA-API
 
 Package: l540x-vdec-media
 Architecture: arm64
-Version: 0.5.0-2
+Version: 0.5.0-3
 Priority: optional
 Section: video
 Maintainer: L540x local build <root@localhost>
 Installed-Size: 258
 Depends: l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1), bubblewrap, libc6 (>= 2.36), libstdc++6, libseccomp2, libgstreamer-plugins-bad1.0-0, libva2 (>= 2.17), libva-wayland2, libva-drm2, python3 (>= 3.11), init-system-helpers (>= 1.56), systemd (>= 252), udev
-Filename: pool/main/l540x-vdec-media_0.5.0-2_arm64.deb
-Size: 61008
-MD5sum: c68dd611708dce8edb74aa7b1e9ed2fa
-SHA1: ca559abf9579e9fb95a2b608bcaab5f35d2bda23
-SHA256: d7cb4b94247bd5e7ad6ab62d3b8e9f39e767dc4703d4e9561c65ff6efc97c102
-SHA512: 7a17fa7bc511d028f8e369d79eab7e33cccc7a8640ca1745332f4bf225254d05aaa72fb6d38a614491d046de7e87e1d6d9a562156ef4d602c6d8fc69bcef48fe
+Filename: pool/main/l540x-vdec-media_0.5.0-3_arm64.deb
+Size: 60184
+MD5sum: 37c9343f36ac6b50ac43cfe182ad984a
+SHA1: fe583a2c6350f6203368a0d46bdcb31ed700703c
+SHA256: cf086ebd727c49a7b81439e57f3a21049cc99942fc1939ece387144271ce35be
+SHA512: 9c608f3af1ba7d82e17e43ae70b6a140a428793e1e0e5c0096e33bd1c769641283e472fd5aca2841d2877bcabf108640fb744bbc9d44c5ff193216f8f09e3eea
 Description: HiSilicon VDEC VA-API driver, render service and media defaults
 
 Package: l540x-wireguard-gui
