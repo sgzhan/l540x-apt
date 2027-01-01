@@ -195,17 +195,17 @@ Description: Lightweight WireGuard GUI and KDE StatusNotifier tray for L540x
 
 Package: l540x-zink
 Architecture: arm64
-Version: 0.5.0-3
+Version: 0.5.0-4
 Priority: optional
 Section: video
 Maintainer: L540x local build <root@localhost>
 Installed-Size: 17089
 Depends: l540x-gpu-runtime (= 0.3.0-2), libc6 (>= 2.36), libgcc-s1, libstdc++6, libzstd1, libvulkan1, libgl1, libegl1, libgles2, libgbm1 (>= 25.0.7), libglvnd0, libwayland-client0, libwayland-server0, libwayland-egl1, libdrm2, libx11-6, libx11-xcb1, libxext6, libxxf86vm1, libxshmfence1, libxcb1, libxcb-dri3-0, libxcb-glx0, libxcb-present0, libxcb-randr0, libxcb-xfixes0, libxcb-shm0, libxcb-sync1, libgl1-mesa-dri, libegl-mesa0, libglx-mesa0, libllvm15
-Filename: pool/main/l540x-zink_0.5.0-3_arm64.deb
-Size: 3285048
-MD5sum: ae5e57215d4c0ef395e7343759235ac1
-SHA1: 7e4dae639cf98f624ce92a52b1cb5cfed044ed9d
-SHA256: f855c4418f5e2c96a729a0c27e775e2bfc20b8142107e6a86c9602848d668a7e
-SHA512: f1b46dfd4b36c531c7b46b439da2ef4d6c34190734c0636f70258ec2a8996015ebe2d1afc4dc3de4d7e5dab4838585babaed38f21944cfb70f35f65eeaaa6389
+Filename: pool/main/l540x-zink_0.5.0-4_arm64.deb
+Size: 3268008
+MD5sum: e283147d3d0c5ec8bbf46bafd2309024
+SHA1: caaf0e66b18b0ed84d957df1b39746db73d36069
+SHA256: a3ff15df348c9c475bcabb816d812e1464dc371105dfe8db7a61cc0a5bc82e69
+SHA512: 3fafa0c61aca9db84e1c9df370de6e412c7a07c1758fbbfc210c52a46bbfb3066148cecb89d4c8746a399956143419437d2c40ac78f1d5cd172f410175eed181
 Description: Maleoon 910 GLVND and Vulkan with VA-API PRIME interop
 
