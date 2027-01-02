@@ -37,22 +37,22 @@ Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
 
 Package: l540x-desktop-polish
 Architecture: arm64
-Version: 1.0.0-5
+Version: 1.0.0-6
 Priority: optional
 Section: x11
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
-Depends: systemd, python3, sddm, fcitx5, libinput10 (>= 1.28.1-1~l540x1), libinput-bin (>= 1.28.1-1~l540x1)
-Filename: pool/main/l540x-desktop-polish_1.0.0-5_arm64.deb
-Size: 5291012
-MD5sum: 65b2dbeb688ba9328e03aac6ce10e4ff
-SHA1: 981e972667528b0d37ac68bdff0f0c1ef3c0b95c
-SHA256: c4d8998f4cbe35f6d8c62e353dc03a51d503b7610db27989fe11d8d503731f48
-SHA512: b160dcbe960986a0181816e3211f5aef7c74836de1410171e4f777da3e6b0684c296fc174977d2bd8bdd99baac23e841efc04ae03de28056575a24cf0ef2ad68
+Depends: systemd, python3, sddm, fcitx5, papirus-icon-theme, libinput10 (>= 1.28.1-1~l540x1), libinput-bin (>= 1.28.1-1~l540x1)
+Filename: pool/main/l540x-desktop-polish_1.0.0-6_arm64.deb
+Size: 5290844
+MD5sum: aa1171966383124ec71484d8745bd070
+SHA1: b84a30a09b446051c39eb002cf34cffdb1046fd3
+SHA256: cc596ae874ee6903a37c52f9d0d6d1ae33274a8bfaf5fe5ea1ea472a2c482bd2
+SHA512: 72c81102e05fca2c1cdb8c24e75c75938a0ab39741429068c5b370dc48476828d1643afa355f57b3cdf5ffd841df4d83f64a1661ecc0f35db7b70c2f1d06681f
 Description: Desktop ergonomics and theme automation for HUAWEI L540x
  Bundles keyd, darkman, timewall, day/night Plasma+GTK theme switcher
- (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend helper,
- X11 libinput/display configs, and fontconfig/fcitx5 integration.
- Native 3-finger drag is provided by libinput10 (>= 1.28.1-1~l540x1).
+ (l540x-theme-mode.sh with Papirus-Light/Dark icons), SDDM HiDPI display setup,
+ idle suspend helper, libinput keyd DWT quirk, X11 configs, and fontconfig/fcitx5
+ integration. Native 3-finger drag is provided by libinput10 (>= 1.28.1-1~l540x1).
 
 Package: l540x-flatpak-gl
 Architecture: arm64
