@@ -37,21 +37,22 @@ Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
 
 Package: l540x-desktop-polish
 Architecture: arm64
-Version: 1.0.0-4
+Version: 1.0.0-5
 Priority: optional
 Section: x11
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
-Depends: systemd, python3, sddm, fcitx5
-Filename: pool/main/l540x-desktop-polish_1.0.0-4_arm64.deb
-Size: 5835580
-MD5sum: e1a9c3416d395c2e61bfdd797684b3b3
-SHA1: b45fe1dcd720e0aaa5eb7a20effba8b1b0e1c3d8
-SHA256: 0ca006f3745c2734044d67175dcc82847f8ee3cf57126814c9c8e630f279decf
-SHA512: a374accb90578b4a727955cc436b0c6f1778f1217b4e821125ffb8c86bc2b66fabf16ef2338dd601d775dfdbf42e7d1976e654d8200652b05aaca5f13d66b03c
+Depends: systemd, python3, sddm, fcitx5, libinput10 (>= 1.28.1-1~l540x1), libinput-bin (>= 1.28.1-1~l540x1)
+Filename: pool/main/l540x-desktop-polish_1.0.0-5_arm64.deb
+Size: 5291012
+MD5sum: 65b2dbeb688ba9328e03aac6ce10e4ff
+SHA1: 981e972667528b0d37ac68bdff0f0c1ef3c0b95c
+SHA256: c4d8998f4cbe35f6d8c62e353dc03a51d503b7610db27989fe11d8d503731f48
+SHA512: b160dcbe960986a0181816e3211f5aef7c74836de1410171e4f777da3e6b0684c296fc174977d2bd8bdd99baac23e841efc04ae03de28056575a24cf0ef2ad68
 Description: Desktop ergonomics and theme automation for HUAWEI L540x
- Bundles keyd, linux-3-finger-drag, darkman, timewall, day/night Plasma+GTK
- theme switcher (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend
- helper, X11 libinput/display configs, and fontconfig/fcitx5 integration.
+ Bundles keyd, darkman, timewall, day/night Plasma+GTK theme switcher
+ (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend helper,
+ X11 libinput/display configs, and fontconfig/fcitx5 integration.
+ Native 3-finger drag is provided by libinput10 (>= 1.28.1-1~l540x1).
 
 Package: l540x-flatpak-gl
 Architecture: arm64
@@ -208,4 +209,44 @@ SHA1: 3c99eb03fc5594c4646dd1d811acaf44ea1c981b
 SHA256: 46811a6a34a820a8d86a078949d7587fc9a024caf6e2c855228f8cd8fafdd931
 SHA512: f048bd3fc836eed4db47f6111e98abdf2c2facf2ac4a4e888ccc72538c7a3eaba9a99f910b6d10e117463bc823be3b4d36db1ac3eec0a8e2d4c4b929039d3c8f
 Description: Maleoon 910 GLVND and Vulkan with VA-API PRIME interop
+
+Package: libinput-bin
+Architecture: arm64
+Version: 1.28.1-1~l540x1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libinput
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: libc6 (>= 2.34), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)
+Filename: pool/main/libinput-bin_1.28.1-1~l540x1_arm64.deb
+Size: 24324
+MD5sum: a9008c9344ad1997d072c2ff39efac49
+SHA1: c47e8c81ae5cdc23dcaec32d1eca7b87eec2d34f
+SHA256: 257fe29d3302f83dd68b207c1dcf88e5d4ca87ce51fffcd17ac312a4011f569c
+SHA512: 9dcf32a421af90f8920480c624d6dfc7ecce988ef7022c29fd355b20bd2d61ee8190490c14e87478546da9c8f685c7ed107fa8c717f6694a0f705c2822e6de5c
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - udev quirks
+ libinput 1.28.1 udev helpers, rules, and quirks database built for Debian 12
+ ARM64 (L540x) to match libinput10 1.28.1-1~l540x1.
+
+Package: libinput10
+Architecture: arm64
+Version: 1.28.1-1~l540x1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libinput
+Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
+Depends: libc6 (>= 2.35), libevdev2 (>= 1.10.0), libmtdev1 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.0.0), libinput-bin (>= 1.28.1-1~l540x1)
+Filename: pool/main/libinput10_1.28.1-1~l540x1_arm64.deb
+Size: 137828
+MD5sum: 8eb901683b2e5b3e190293e6a95771fb
+SHA1: fa29b03bef390a59bacb51f998ba74a778449428
+SHA256: 4b189e80ea614c0262825bb09654097e3f124a99e0f8f12e22cbf36b70ed2e54
+SHA512: 6780322e8ec10b096d6da5cc7f35bcb4c18d6f635f50a3c22e2ebe83374af2922f21e2f005f4501a11b105493abc1f85c3f5ccf8f9cfdeca1f31961d1629fdc0
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - shared library
+ libinput 1.28.1 built for Debian 12 ARM64 (L540x) with native 3-finger drag
+ enabled by default on multi-touch touchpads supporting >= 3 slots.
 
