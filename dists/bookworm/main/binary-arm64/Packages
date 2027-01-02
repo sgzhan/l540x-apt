@@ -37,17 +37,17 @@ Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
 
 Package: l540x-desktop-polish
 Architecture: arm64
-Version: 1.0.0-3
+Version: 1.0.0-4
 Priority: optional
 Section: x11
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: systemd, python3, sddm, fcitx5
-Filename: pool/main/l540x-desktop-polish_1.0.0-3_arm64.deb
-Size: 5835132
-MD5sum: 989a0b1efec345ed48651e020ee419a4
-SHA1: ac5e17fa3ed39ec182d0d5bb03e79af2d95eb1d7
-SHA256: 8fbe5e31a65da990861c90d74ddd892a5ffa943ceaacd691532af6a74f5951b1
-SHA512: 8ae04cf6bc26c41b0d2f4db620189e4b5114b75ac5e0aeccf5616c08163b7ff832d67fae943ff405aa03114e8a9a19bfd48101951403d2729d1d9f3fae134f68
+Filename: pool/main/l540x-desktop-polish_1.0.0-4_arm64.deb
+Size: 5835580
+MD5sum: e1a9c3416d395c2e61bfdd797684b3b3
+SHA1: b45fe1dcd720e0aaa5eb7a20effba8b1b0e1c3d8
+SHA256: 0ca006f3745c2734044d67175dcc82847f8ee3cf57126814c9c8e630f279decf
+SHA512: a374accb90578b4a727955cc436b0c6f1778f1217b4e821125ffb8c86bc2b66fabf16ef2338dd601d775dfdbf42e7d1976e654d8200652b05aaca5f13d66b03c
 Description: Desktop ergonomics and theme automation for HUAWEI L540x
  Bundles keyd, linux-3-finger-drag, darkman, timewall, day/night Plasma+GTK
  theme switcher (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend
