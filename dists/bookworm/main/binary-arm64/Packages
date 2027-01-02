@@ -232,19 +232,19 @@ Description: input device management and event handling library - udev quirks
 
 Package: libinput10
 Architecture: arm64
-Version: 1.28.1-1~l540x1
+Version: 1.28.1-1~l540x2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libinput
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: libc6 (>= 2.35), libevdev2 (>= 1.10.0), libmtdev1 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.0.0), libinput-bin (>= 1.28.1-1~l540x1)
-Filename: pool/main/libinput10_1.28.1-1~l540x1_arm64.deb
-Size: 137828
-MD5sum: 8eb901683b2e5b3e190293e6a95771fb
-SHA1: fa29b03bef390a59bacb51f998ba74a778449428
-SHA256: 4b189e80ea614c0262825bb09654097e3f124a99e0f8f12e22cbf36b70ed2e54
-SHA512: 6780322e8ec10b096d6da5cc7f35bcb4c18d6f635f50a3c22e2ebe83374af2922f21e2f005f4501a11b105493abc1f85c3f5ccf8f9cfdeca1f31961d1629fdc0
+Filename: pool/main/libinput10_1.28.1-1~l540x2_arm64.deb
+Size: 109284
+MD5sum: fdc3dafbe11f431ff69c76db434c9674
+SHA1: 429ac939df422c1383a208a912a9ac71db84fe38
+SHA256: 7d4d85b44d514dab85d1db53538624b514a67b5c5ff638962f09f069b9d3a9a8
+SHA512: b399b00e3210650fcc9f033acadd97ce4ed71d3cba15c05d614b00b408293654a3e4d25b2cea46617c26505f495004d76f55657c261a481eadbce8f88ff756b1
 Homepage: https://www.freedesktop.org/wiki/Software/libinput/
 Description: input device management and event handling library - shared library
  libinput 1.28.1 built for Debian 12 ARM64 (L540x) with native 3-finger drag
