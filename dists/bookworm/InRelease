@@ -5,30 +5,30 @@ Origin: L540x-APT
 Label: L540x-APT
 Suite: bookworm
 Codename: bookworm
-Date: Sat, 02 Jan 2027 03:59:59 +0000
+Date: Sat, 02 Jan 2027 05:58:24 +0000
 Architectures: arm64
 Components: main
 Description: HUAWEI QingYun L540x-A101 (Kirin 9000C / Maleoon 910) Debian 12 ARM64 GPU & Media APT Repository
 MD5Sum:
- 8de576f647a604503f26c53965bde394            11201 main/binary-arm64/Packages
- 2521914f4a1def8d53d6c3f353100d23             5006 main/binary-arm64/Packages.gz
- 87c04c534802c1c653828b809623912d             4840 main/binary-arm64/Packages.xz
+ 4f049c5fc8e72085c66acc9a1b7c3743            11201 main/binary-arm64/Packages
+ f5c8d0d26201b9bba628598a55f91419             5007 main/binary-arm64/Packages.gz
+ 815c2b153862784ac8694e5cbb06784e             4844 main/binary-arm64/Packages.xz
 SHA1:
- 3ab5c85946614988507c57405b3e048d586655b8            11201 main/binary-arm64/Packages
- ceec25769717abb32aeaaddad4653c1381f12f06             5006 main/binary-arm64/Packages.gz
- db635602d9fd729dfb115f6e869ac1436b5d202b             4840 main/binary-arm64/Packages.xz
+ 11461ad0900a476f27818b0037ceed1733d5e7ac            11201 main/binary-arm64/Packages
+ 4ca4bfaeaafed7d3f43019e7625d72dc378ca6aa             5007 main/binary-arm64/Packages.gz
+ 7e91b1263b18d45b45211eacd4b4cd28e2fd211f             4844 main/binary-arm64/Packages.xz
 SHA256:
- 2b659b52be21ea0c2ca54167cdd2be4c10b79000d1d11fee8b40336d8248d529            11201 main/binary-arm64/Packages
- b663d173a02ff829a10ba9b080e7fa2e66e5de3022557d1c03ef4eded0b124ba             5006 main/binary-arm64/Packages.gz
- 4a70144fd5cf7dff43e172cd041cc9be125984b4e66f6852ddc7065bd4836f2a             4840 main/binary-arm64/Packages.xz
+ 4c1e340b08814cd0a544433b30b0f32a510bc08bbe18e7fc919c10f11c83929b            11201 main/binary-arm64/Packages
+ b551a7cd1dabeb410d24fc688800b3571af26dd585c986c4ad0df67a7474c7be             5007 main/binary-arm64/Packages.gz
+ 85793bdf55b627e77ba5f04ed316e388c9ba4c6b6641d51de5fcb9ad06437d0c             4844 main/binary-arm64/Packages.xz
 SHA512:
- 024a912ac2f6d76db1887d00d8e3e365736389abc140e2018b7f29d84ac672f0a89ed7622472c5f6044cdcf788a226410b921a04150ad5b0417e9fd76db0cf8b            11201 main/binary-arm64/Packages
- 82f1e984951da6fb4a40748dc772668bf4b67fc464a4ea1cdfe6053f66dce0823f95384dc658043ba3354f33e37899c0a717ebe64cd74f678d40c90943fcdfa4             5006 main/binary-arm64/Packages.gz
- 38b814012f70c211faa20848214b29ce99e376ffecd9369eb6a32b995e4bd2da69664382b39e0684147c856e6eb04b199978ea3285f78b5b3d9cbfa821ca6e17             4840 main/binary-arm64/Packages.xz
+ 1fc1717268f65f973888c69efc68060a99d99403e169c82ce129d8986e0d91ca1826b3c9586b3788076d27d6d168e71cac611849c1e8117521a87e7dda4cb2d5            11201 main/binary-arm64/Packages
+ 2536b71b8b448dce646f5ecfc197de4b41b0541036149edd579eca720ab84f36a598ad0a959f5723f06ef810b3b9600f287af304e358e178bba4842b9c6bf4fb             5007 main/binary-arm64/Packages.gz
+ 73412da58d4fd2efc6d042a1215163fe20e098e0ad60431cec555fa7755cfe627a7e963d86451d4c6eeb3b43144479812e12eba616dd2278b7e6a552a5a2379e             4844 main/binary-arm64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iIQEARYIACwWIQSsgA7zD/RDGoE4fiLTAXuPmyHVZgUCazh2Pw4cYXB0QGhlbWFw
-LnRvcAAKCRDTAXuPmyHVZkmlAP9AnuEkf6mEn728KE4JlWiiX/55muqVyZ5e4uLg
-B1NhRAD8C10GyIInrmFSoN2TuINxaPyP3O3/pZKW54ncLbei9QY=
-=nEBE
+iIQEARYIACwWIQSsgA7zD/RDGoE4fiLTAXuPmyHVZgUCaziSAA4cYXB0QGhlbWFw
+LnRvcAAKCRDTAXuPmyHVZuRpAQCGokeotPwPOHMzbFZROOcCD18vYocLFOqNzv1r
+aH7alQD+IvyPKZDKiCJg7IQFkIr0tsgzK4JNTuCAUOOJQkSTAwY=
+=6AIE
 -----END PGP SIGNATURE-----
