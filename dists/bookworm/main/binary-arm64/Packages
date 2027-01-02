@@ -55,17 +55,17 @@ Description: Desktop ergonomics and theme automation for HUAWEI L540x
 
 Package: l540x-flatpak-gl
 Architecture: arm64
-Version: 0.4.1-10
+Version: 0.4.1-11
 Priority: optional
 Section: libs
 Maintainer: L540x local integration <root@localhost>
 Depends: flatpak, python3 (>= 3.11), l540x-gpu-runtime (= 0.3.0-2), libllvm15, libicu72, libedit2, libxml2, libz3-4, libbsd0, libmd0
-Filename: pool/main/l540x-flatpak-gl_0.4.1-10_arm64.deb
-Size: 3917936
-MD5sum: 90d86533a7244fc09eb5452aceeb1d61
-SHA1: e906141687f95003a722812a2029e2b7a041cb0c
-SHA256: d3ff24d7d76248c794848b8bbc6eeff81d1dc2c86899b0ce0374183b0693b63a
-SHA512: 6c46eb474afa9b9c1dcf185bcff9dc07fae3a52be8f22245fbd9e939817535753dfdfab1c6ca14f72917cd845da59be85d38a2bfb5045c2838a47f61a45f82dd
+Filename: pool/main/l540x-flatpak-gl_0.4.1-11_arm64.deb
+Size: 3918000
+MD5sum: 51ddb7d94ad40398c0fc93dc0d96db74
+SHA1: 4c17d20f3ad2e8e486168ff75b485f275f50d251
+SHA256: 2dff6e86f71d77016ee09635c94da9bbfeb63fa9bc69227039836827bcbc9856
+SHA512: 7b7f94f0981621cf94ea662f5a94cd6963b61adb22ee199abfe9dd536a03b085620e75915b76519cb2cf0c1c342a8457e239d0ef6f515200c54a78c823e97d25
 Description: L540x Maleoon GL.host driver for Freedesktop 25.08 and 26.08
  GLVND, native GLES, Vulkan, Zink, llvmpipe and a hisi-dpu GBM backend.
  Existing sandbox and device permissions are retained.
