@@ -37,17 +37,17 @@ Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
 
 Package: l540x-desktop-polish
 Architecture: arm64
-Version: 1.0.0-2
+Version: 1.0.0-3
 Priority: optional
 Section: x11
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: systemd, python3, sddm, fcitx5
-Filename: pool/main/l540x-desktop-polish_1.0.0-2_arm64.deb
-Size: 5518428
-MD5sum: fa7fc7ba4b0e74426201704d73555d8d
-SHA1: 40b7bd195b555f5d8a8479aebc311e13cf7c9580
-SHA256: 9e148ab64797f7ce124958f723892330324ef4d608c43fd8149e59935bf80747
-SHA512: e3dce167457eaf94ae137fdaa6bdb23e21697158a8a937e481d934979a7a5255bfc22dcae408fc2cd37c333bd0677cd86480ba643bd005fe3c1eae0b632c367c
+Filename: pool/main/l540x-desktop-polish_1.0.0-3_arm64.deb
+Size: 5835132
+MD5sum: 989a0b1efec345ed48651e020ee419a4
+SHA1: ac5e17fa3ed39ec182d0d5bb03e79af2d95eb1d7
+SHA256: 8fbe5e31a65da990861c90d74ddd892a5ffa943ceaacd691532af6a74f5951b1
+SHA512: 8ae04cf6bc26c41b0d2f4db620189e4b5114b75ac5e0aeccf5616c08163b7ff832d67fae943ff405aa03114e8a9a19bfd48101951403d2729d1d9f3fae134f68
 Description: Desktop ergonomics and theme automation for HUAWEI L540x
  Bundles keyd, linux-3-finger-drag, darkman, timewall, day/night Plasma+GTK
  theme switcher (l540x-theme-mode.sh), SDDM HiDPI display setup, idle suspend
@@ -55,17 +55,17 @@ Description: Desktop ergonomics and theme automation for HUAWEI L540x
 
 Package: l540x-flatpak-gl
 Architecture: arm64
-Version: 0.4.1-8
+Version: 0.4.1-9
 Priority: optional
 Section: libs
 Maintainer: L540x local integration <root@localhost>
 Depends: flatpak, python3 (>= 3.11), l540x-gpu-runtime (= 0.3.0-2), libllvm15, libicu72, libedit2, libxml2, libz3-4, libbsd0, libmd0
-Filename: pool/main/l540x-flatpak-gl_0.4.1-8_arm64.deb
-Size: 3612104
-MD5sum: 1fce612f1a29f6a86ea6021c98f89abe
-SHA1: bba6885a1d896ec449d8f4871f2100c791236a95
-SHA256: f5d34900ce41952218b8a33d3a2c841dd361a4de2b3743001903a8800f4fe5ac
-SHA512: ca61d03427427bc0e69b4981aaab9ea5cbd647593fb81d58ae87d268f4136c83aadb849bd33cf80e47bd153f9fb25cdefd43455bd2b1829026b14ff3be7c48d8
+Filename: pool/main/l540x-flatpak-gl_0.4.1-9_arm64.deb
+Size: 3917820
+MD5sum: e18b6aab4dbf8886ea1c6e4dd5bd2111
+SHA1: 5fff6d7fced8e530e24b01730026cadf7a9ebee1
+SHA256: cb3240771abf485c305c453bb7bc197593b945ad4fbb4803fb7c86da7e562562
+SHA512: a461c3f1162256ab808e2621e1a9c6f78cd588c26bbcddc5e7b7490a8e9c589fcb69517a5ce706c8e258cfbfd0e431bc373c2e0595136920211557ab52b9b806
 Description: L540x Maleoon GL.host driver for Freedesktop 25.08 and 26.08
  GLVND, native GLES, Vulkan, Zink, llvmpipe and a hisi-dpu GBM backend.
  Existing sandbox and device permissions are retained.
@@ -128,18 +128,18 @@ Description: L540x B250 private EGL, GBM and KMS driver integration (ABI 1)
 
 Package: l540x-plasma-session
 Architecture: arm64
-Version: 0.5.0-1
+Version: 0.5.0-2
 Priority: optional
 Section: x11
 Maintainer: L540x local build <root@localhost>
 Installed-Size: 22915
-Depends: bluedevil, breeze, breeze-icon-theme, bubblewrap, dbus-user-session, dolphin, fcitx5-frontend-qt5, firefox-esr, firefox-esr-l10n-zh-cn, fonts-noto-cjk, kcalc, kde-config-screenlocker, kde-spectacle, kded5, kimageformat-plugins, kio-extras, konsole, kscreen, ksystemstats, kwayland-integration, kwin-style-breeze, kwrite, libpam-systemd, libqt5sql5-sqlite, libxcb-cursor0, libxcb-xinerama0, plasma-desktop, plasma-integration, plasma-nm, plasma-pa, plasma-systemmonitor, plasma-workspace-wayland, polkit-kde-agent-1, powerdevil, python3, qdbus-qt5, qml-module-org-kde-qqc2desktopstyle, qtwayland5, xauth, xdg-desktop-portal-kde, xdg-utils, xwayland, kwin-wayland (>= 4:5.27.5), kwin-wayland (<< 4:5.28~), kwin-common (>= 4:5.27.5), kwin-common (<< 4:5.28~), l540x-plasma-driver (>= 0.2.0-4), l540x-plasma-driver (<< 0.3~), sddm, sddm-theme-breeze, libvulkan1, xdg-dbus-proxy, libffi8, libdrm2, libwayland-egl1, l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1)
-Filename: pool/main/l540x-plasma-session_0.5.0-1_arm64.deb
-Size: 2150008
-MD5sum: 08e510b7ee3d317573934754c294319d
-SHA1: c7813c229b2c4ae566779c4480ac043b26365cd5
-SHA256: f4022379255c7c91383363a0ba557c18ace99b4dbe5b7194aad0d1a2018c2665
-SHA512: 9d231ac4441c2ddfeed5dbc038714efa52a7b4f86f95bf24a335638b242ed87060d0a50a81c0f2966e8d522e83eb0b6edaacf976ac8bd2bb3059c9960f37032c
+Depends: bluedevil, breeze, breeze-icon-theme, bubblewrap, dbus-user-session, dolphin, fcitx5-frontend-qt5, google-chrome-stable | www-browser, fonts-noto-cjk, kcalc, kde-config-screenlocker, kde-spectacle, kded5, kimageformat-plugins, kio-extras, konsole, kscreen, ksystemstats, kwayland-integration, kwin-style-breeze, kwrite, libpam-systemd, libqt5sql5-sqlite, libxcb-cursor0, libxcb-xinerama0, plasma-desktop, plasma-integration, plasma-nm, plasma-pa, plasma-systemmonitor, plasma-workspace-wayland, polkit-kde-agent-1, powerdevil, python3, qdbus-qt5, qml-module-org-kde-qqc2desktopstyle, qtwayland5, xauth, xdg-desktop-portal-kde, xdg-utils, xwayland, kwin-wayland (>= 4:5.27.5), kwin-wayland (<< 4:5.28~), kwin-common (>= 4:5.27.5), kwin-common (<< 4:5.28~), l540x-plasma-driver (>= 0.2.0-4), l540x-plasma-driver (<< 0.3~), sddm, sddm-theme-breeze, libvulkan1, xdg-dbus-proxy, libffi8, libdrm2, libwayland-egl1, l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1)
+Filename: pool/main/l540x-plasma-session_0.5.0-2_arm64.deb
+Size: 2372620
+MD5sum: 885f1e66d5305a16bc6e78fee474a5f0
+SHA1: 81be6f664935464aaf0a1580651f3632d0ab2b6a
+SHA256: 3477f43ba721b1cbeff28845c88824dca8b56cf201c34b08e8598b63d8b6d5be
+SHA512: 776a96e997d5720cd887f3b49ac1f06b3f3de4c346aa2131ba9757c31762174511e34a7f58f2b82eee334f8bda3af3e777757815f36d75594c958010025f16df
 Description: SDDM session and panel support for distribution KWin
 
 Package: l540x-vdec-driver
@@ -161,18 +161,18 @@ Description: L540x VDEC transition to system VA-API
 
 Package: l540x-vdec-media
 Architecture: arm64
-Version: 0.6.0-3
+Version: 0.6.0-4
 Priority: optional
 Section: video
 Maintainer: L540x local build <root@localhost>
 Installed-Size: 348
 Depends: l540x-gpu-runtime (= 0.3.0-2), l540x-zink (>= 0.5.0-1), bubblewrap, libc6 (>= 2.36), libstdc++6, libseccomp2, libgstreamer-plugins-bad1.0-0, libva2 (>= 2.17), libva-wayland2, libva-drm2, python3 (>= 3.11), init-system-helpers (>= 1.56), systemd (>= 252), udev
-Filename: pool/main/l540x-vdec-media_0.6.0-3_arm64.deb
-Size: 59512
-MD5sum: c0cb181cd06f8c2e5785dac2c76209a5
-SHA1: 1068ace7a01affa6e450840eb9203c79ea1f3f7e
-SHA256: 57a052454f6bc3a7366bce2c73fc07f416bf7e85bcdb2440efbfdd99d0a56cc3
-SHA512: 1cc517b687a930f5a19b0895654a5bdc871e36b04bee881babd811720f7c4349ad51385c6eb84160bd1090614a58a6f66e720fc50e6a258d40f7205586428cc0
+Filename: pool/main/l540x-vdec-media_0.6.0-4_arm64.deb
+Size: 59888
+MD5sum: aecec3f9fb4cef5b336830ab75367af8
+SHA1: 10fc97de03b8b47a771b27c5c7a43e6de3b1dae0
+SHA256: 1a2e6c84df809735bf9a3916e4031b280e902a41aa52caeaef406e365cf89c98
+SHA512: 7a534db9851b8c7741ae2d186293cee553ac52a17376dfd3ae076fba7979bed228c73ec32d611f01f0967ab8e98feba2b580cb12ac320e62f50ba479bda6b1d5
 Description: HiSilicon VDEC VA-API driver, render service and media defaults
 
 Package: l540x-wireguard-gui
