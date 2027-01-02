@@ -37,17 +37,17 @@ Description: Static icon, cursor, font, and SDDM wallpaper assets for L540x
 
 Package: l540x-desktop-polish
 Architecture: arm64
-Version: 1.0.0-6
+Version: 1.0.0-7
 Priority: optional
 Section: x11
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: systemd, python3, sddm, fcitx5, papirus-icon-theme, libinput10 (>= 1.28.1-1~l540x1), libinput-bin (>= 1.28.1-1~l540x1)
-Filename: pool/main/l540x-desktop-polish_1.0.0-6_arm64.deb
-Size: 5290844
-MD5sum: aa1171966383124ec71484d8745bd070
-SHA1: b84a30a09b446051c39eb002cf34cffdb1046fd3
-SHA256: cc596ae874ee6903a37c52f9d0d6d1ae33274a8bfaf5fe5ea1ea472a2c482bd2
-SHA512: 72c81102e05fca2c1cdb8c24e75c75938a0ab39741429068c5b370dc48476828d1643afa355f57b3cdf5ffd841df4d83f64a1661ecc0f35db7b70c2f1d06681f
+Filename: pool/main/l540x-desktop-polish_1.0.0-7_arm64.deb
+Size: 5294288
+MD5sum: 5a0cec11a2c010dc379af4a898afa05c
+SHA1: 48f8e004397118fc502874766e07327387f50516
+SHA256: 7e5490c6929da4ed1b1a3f0413891e3553b13403a67923a88ac158005c339f1f
+SHA512: 83fd85057a92626d4a8fdeb3cb065eab8c534ccae10c9274090928b4be476d3174cf4e10d446a253c0e1c3cfa2c59486e51dbc456bd02955357501282c006c37
 Description: Desktop ergonomics and theme automation for HUAWEI L540x
  Bundles keyd, darkman, timewall, day/night Plasma+GTK theme switcher
  (l540x-theme-mode.sh with Papirus-Light/Dark icons), SDDM HiDPI display setup,
@@ -178,17 +178,17 @@ Description: HiSilicon VDEC VA-API driver, render service and media defaults
 
 Package: l540x-wireguard-gui
 Architecture: all
-Version: 1.0.0-1
+Version: 1.0.0-2
 Priority: optional
 Section: net
 Maintainer: L540x Debian 12 Maintainer <apt@hemap.top>
 Depends: python3, python3-gi, gir1.2-gtk-3.0, wireguard-tools, wireguard-go, sudo
-Filename: pool/main/l540x-wireguard-gui_1.0.0-1_all.deb
-Size: 8012
-MD5sum: 05a3666c6d99ba45bea986a7cb502947
-SHA1: 21b2976c3c05a6d10b85dda2da14e73f1e0e22c8
-SHA256: 8b1b0e07084ecd0f89e9365687e89b1975ebf589dde74d66c2ec7b4b9cc87e69
-SHA512: eff66108fdc46225afe144077fc47000352949721e205fde8be1304020a3d93732b0e46fdac520d9ff7472be5677f092819ee4ee8c819f985be464c9e04891d6
+Filename: pool/main/l540x-wireguard-gui_1.0.0-2_all.deb
+Size: 8052
+MD5sum: 3d3bb0d505b1a81047face4438b8af31
+SHA1: 1fde32d5e1959736ba4942b7ede2759acd3418f0
+SHA256: 6a3cdff037a3e74546132daf52a9e401f0b3447a80afdea4fa8b8c367d69b680
+SHA512: 94a225d5c7884a50b9a77a6a6a40d8cde6e041e00a1d1887e6a16b7df61bccf6547058ecbf70a431dae5f9f5c19e2754ad1fb7b413bbcdcfcb689406aa258319
 Description: Lightweight WireGuard GUI and KDE StatusNotifier tray for L540x
  Provides a GTK3 WireGuard tunnel manager with native KDE StatusNotifierItem
  system tray integration and a privileged wg-ctl helper for userspace
